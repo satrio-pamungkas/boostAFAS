@@ -1,0 +1,171 @@
+{
+  "format_version": 1,
+  "n_features": 2,
+  "feature_names": [
+    "steer_lmin_s2",
+    "polar_total"
+  ],
+  "n_actions": 13,
+  "plain_history": 5,
+  "plain_relative": true,
+  "plain_trend": false,
+  "plain_ratio": true,
+  "plain_no_filled": true,
+  "plain_no_neighbours": false,
+  "plain_no_history": false,
+  "plain_no_current": false,
+  "plain_no_zscore": false,
+  "plain_channels": null,
+  "observation_dim": 47,
+  "segments": {
+    "current": [
+      0,
+      4
+    ],
+    "neighbours": [
+      {
+        "direction": "-Z",
+        "visited": [
+          4,
+          5
+        ],
+        "features": [
+          5,
+          7
+        ]
+      },
+      {
+        "direction": "+Z",
+        "visited": [
+          7,
+          8
+        ],
+        "features": [
+          8,
+          10
+        ]
+      },
+      {
+        "direction": "-X",
+        "visited": [
+          10,
+          11
+        ],
+        "features": [
+          11,
+          13
+        ]
+      },
+      {
+        "direction": "+X",
+        "visited": [
+          13,
+          14
+        ],
+        "features": [
+          14,
+          16
+        ]
+      },
+      {
+        "direction": "-Y",
+        "visited": [
+          16,
+          17
+        ],
+        "features": [
+          17,
+          19
+        ]
+      },
+      {
+        "direction": "+Y",
+        "visited": [
+          19,
+          20
+        ],
+        "features": [
+          20,
+          22
+        ]
+      }
+    ],
+    "history_slots": [
+      {
+        "slot": 1,
+        "filled": [
+          22,
+          22
+        ],
+        "features": [
+          22,
+          24
+        ],
+        "offset_zxy": [
+          24,
+          27
+        ]
+      },
+      {
+        "slot": 2,
+        "filled": [
+          27,
+          27
+        ],
+        "features": [
+          27,
+          29
+        ],
+        "offset_zxy": [
+          29,
+          32
+        ]
+      },
+      {
+        "slot": 3,
+        "filled": [
+          32,
+          32
+        ],
+        "features": [
+          32,
+          34
+        ],
+        "offset_zxy": [
+          34,
+          37
+        ]
+      },
+      {
+        "slot": 4,
+        "filled": [
+          37,
+          37
+        ],
+        "features": [
+          37,
+          39
+        ],
+        "offset_zxy": [
+          39,
+          42
+        ]
+      },
+      {
+        "slot": 5,
+        "filled": [
+          42,
+          42
+        ],
+        "features": [
+          42,
+          44
+        ],
+        "offset_zxy": [
+          44,
+          47
+        ]
+      }
+    ]
+  }
+}

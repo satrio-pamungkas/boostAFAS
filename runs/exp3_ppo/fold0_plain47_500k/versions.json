@@ -1,0 +1,9 @@
+{
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+  "commit": "95d5048c8623050ba747a8a16940952c23c87350",
+  "numpy": "2.5.4",
+  "gymnasium": "1.4.0",
+  "torch": "2.8.0+cu129",
+  "stable_baselines3": "2.9.2"
+}

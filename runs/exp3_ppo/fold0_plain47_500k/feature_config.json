@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "feature_names": [
+    "steer_lmin_s2",
+    "polar_total"
+  ],
+  "min_image_side": 16,
+  "expected_image_shape": [
+    388,
+    388
+  ],
+  "polar": {
+    "band_edges": [
+      6,
+      13,
+      29,
+      63
+    ],
+    "n_slices": 4,
+    "use_power": false,
+    "window": true,
+    "share_normalize": false,
+    "include_total": true,
+    "median_ksize": 7,
+    "log_polar": false,
+    "total_only": true,
+    "lmin_first": true
+  }
+}

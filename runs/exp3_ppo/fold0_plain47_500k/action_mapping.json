@@ -1,0 +1,70 @@
+{
+  "action_set": "full13",
+  "num_actions": 13,
+  "stop_action": 0,
+  "actions": {
+    "0": "STOP",
+    "1": "FOCUS_NEG_COARSE",
+    "2": "FOCUS_NEG_FINE",
+    "3": "FOCUS_POS_FINE",
+    "4": "FOCUS_POS_COARSE",
+    "5": "STIGX_NEG_COARSE",
+    "6": "STIGX_NEG_FINE",
+    "7": "STIGX_POS_FINE",
+    "8": "STIGX_POS_COARSE",
+    "9": "STIGY_NEG_COARSE",
+    "10": "STIGY_NEG_FINE",
+    "11": "STIGY_POS_FINE",
+    "12": "STIGY_POS_COARSE"
+  },
+  "moves": {
+    "FOCUS_NEG_COARSE": {
+      "axis": "Z",
+      "delta": -2
+    },
+    "FOCUS_NEG_FINE": {
+      "axis": "Z",
+      "delta": -1
+    },
+    "FOCUS_POS_FINE": {
+      "axis": "Z",
+      "delta": 1
+    },
+    "FOCUS_POS_COARSE": {
+      "axis": "Z",
+      "delta": 2
+    },
+    "STIGX_NEG_COARSE": {
+      "axis": "X",
+      "delta": -2
+    },
+    "STIGX_NEG_FINE": {
+      "axis": "X",
+      "delta": -1
+    },
+    "STIGX_POS_FINE": {
+      "axis": "X",
+      "delta": 1
+    },
+    "STIGX_POS_COARSE": {
+      "axis": "X",
+      "delta": 2
+    },
+    "STIGY_NEG_COARSE": {
+      "axis": "Y",
+      "delta": -2
+    },
+    "STIGY_NEG_FINE": {
+      "axis": "Y",
+      "delta": -1
+    },
+    "STIGY_POS_FINE": {
+      "axis": "Y",
+      "delta": 1
+    },
+    "STIGY_POS_COARSE": {
+      "axis": "Y",
+      "delta": 2
+    }
+  }
+}
